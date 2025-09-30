@@ -1,16 +1,34 @@
-## Hi there 👋
 
-<!--
-**kraasch/kraasch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Howdy! Name's Alex!
 
-Here are some ideas to get you started:
+Amongst my interests are such elements as
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  - computer-aided learning,
+  - game development and
+  - computer security.
+
+So long!
+
+<table>
+  <tr>
+    <td>
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kraasch&layout=compact&hide_border=true&theme=transparent&text_color=38bdae&langs_count=12&cache_seconds=86400" alt="Most Used Languages" />
+    </td>
+    <td>
+      <img src="https://github-readme-stats.vercel.app/api?username=kraasch&custom_title=Alexes%20GitHub%20Stats&show_icons=true&hide_border=true&theme=transparent&text_color=38bdae&cache_seconds=86400" alt="Alex's GitHub Stats" />
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary>Even more stats</summary>
+  <br />
+  <a href="https://github-profile-summary-cards.vercel.app/demo.html">Github stats</a>:
+  <br />
+  <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kraasch&theme=aura" alt="general" width="600"/>
+  <br />
+  <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kraasch&theme=aura" alt="languages by repo" width="299"/><img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kraasch&theme=aura" alt="languages by commit" width="299"/>
+  <br />
+  <img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=kraasch&theme=aura" alt="stats" width="299"/><img src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kraasch&theme=aura&utcOffset=8" alt="commits" width="299"/>
+</details>
+
