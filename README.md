@@ -9,19 +9,12 @@ Amongst my interests are such elements as
 
 So long!
 
-<table>
-  <tr>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kraasch&layout=compact&hide_border=true&theme=transparent&text_color=38bdae&langs_count=12&cache_seconds=86400" alt="Most Used Languages" />
-    </td>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=kraasch&custom_title=Alexes%20GitHub%20Stats&show_icons=true&hide_border=true&theme=transparent&text_color=38bdae&cache_seconds=86400" alt="Alex's GitHub Stats" />
-    </td>
-  </tr>
-</table>
-
 <details>
-  <summary>Even more stats</summary>
+  <summary>Some stats »</summary>
+  <br />
+  <img src="https://github-readme-stats.vercel.app/api?username=kraasch&custom_title=Alexes%20GitHub%20Stats&show_icons=true&hide_border=true&theme=transparent&text_color=38bdae&cache_seconds=86400" alt="Alex's GitHub Stats" />
+  <br />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kraasch&layout=compact&hide_border=true&theme=transparent&text_color=38bdae&langs_count=12&cache_seconds=86400" alt="Most Used Languages" />
   <br />
   <a href="https://github-profile-summary-cards.vercel.app/demo.html">Github stats</a>:
   <br />
